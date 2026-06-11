@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAFAF7;
+  --surface: #FFFFFF;
+  --fg: #0E1116;
+  --muted: #5B6470;
+  --border: #E6E4DD;
+  --accent: #FF6A1F;
+  --accent-soft: #FFE7D6;
+}
+
+.dark {
+  --bg: #0B0D10;
+  --surface: #14171C;
+  --fg: #ECEDEE;
+  --muted: #9AA1AB;
+  --border: #23272E;
+  --accent: #FF7A33;
+  --accent-soft: #3A1F12;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans), ui-sans-serif, system-ui;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--accent); color: white; }
+
+*:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
